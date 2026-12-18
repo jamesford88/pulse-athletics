@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pulse Athletics — Strength, Conditioning &amp; Ride</title>
+  <meta name="description" content="Pulse Athletics is a boutique training studio offering strength, HIIT, ride and recovery classes, coached by people who care." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="nav">
+    <a href="#top" class="logo">PULSE<span>●</span></a>
+    <nav>
+      <a href="#classes">Classes</a>
+      <a href="#schedule">Schedule</a>
+      <a href="#coaches">Coaches</a>
+      <a href="#pricing">Pricing</a>
+    </nav>
+    <a href="#pricing" class="btn btn-lime">Free first class</a>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-bg" aria-hidden="true">
+        <svg viewBox="0 0 1200 300" preserveAspectRatio="none" class="ecg">
+          <path d="M0 150 H360 L390 150 L410 90 L430 210 L455 30 L480 260 L505 150 L540 150 H760 L790 150 L810 110 L830 190 L850 150 H1200" />
+        </svg>
+      </div>
+      <div class="hero-content">
+        <p class="tag"><span class="live"></span> 6 classes running today · Shoreditch</p>
+        <h1>
+          <span>Train</span>
+          <span class="outline">harder.</span>
+          <span>Recover <i>smarter.</i></span>
+        </h1>
+        <div class="hero-row">
+          <p>Strength, conditioning, ride and recovery classes in a studio built for results. Small groups, real coaching, and progress you can measure.</p>
+          <div class="hero-btns">
+            <a href="#pricing" class="btn btn-lime btn-lg">Claim your free class →</a>
+            <a href="#schedule" class="btn btn-ghost btn-lg">View timetable</a>
+          </div>
+        </div>
+      </div>
+      <div class="hero-stats">
+        <div><strong>4.9</strong><span>★ 1,200+ reviews</span></div>
+        <div><strong>12</strong><span>max per class</span></div>
+        <div><strong>40+</strong><span>classes weekly</span></div>
+        <div><strong>6am</strong><span>first class daily</span></div>
+      </div>
+    </section>
+
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <span>Strength</span><b>✕</b><span>HIIT</span><b>✕</b><span>Ride</span><b>✕</b><span>Mobility</span><b>✕</b><span>Boxing</span><b>✕</b><span>Recovery</span><b>✕</b>
+        <span>Strength</span><b>✕</b><span>HIIT</span><b>✕</b><span>Ride</span><b>✕</b><span>Mobility</span><b>✕</b><span>Boxing</span><b>✕</b><span>Recovery</span><b>✕</b>
+      </div>
+    </div>
+
+    <section class="classes" id="classes">
+      <div class="head">
+        <h2>Pick your<br /><span class="lime">poison.</span></h2>
+        <p>Four disciplines, each programmed in eight-week blocks so you're always progressing, never guessing.</p>
+      </div>
+      <div class="class-grid">
+        <article class="class-card" style="--c:#d4ff3a">
+          <div class="cc-top"><span class="cc-num">01</span><span class="cc-int">Intensity ●●●○</span></div>
+          <h3>Strength Lab</h3>
+          <p>Barbell-focused sessions built on compound lifts. Get coached on every rep, track every PR.</p>
+          <ul><li>50 min</li><li>All levels</li></ul>
+        </article>
+        <article class="class-card" style="--c:#ff4d2e">
+          <div class="cc-top"><span class="cc-num">02</span><span class="cc-int">Intensity ●●●●</span></div>
+          <h3>Burn</h3>
+          <p>Heart-rate-led HIIT on rowers, sleds and bikes. Live HR on screen so you know you've earned it.</p>
+          <ul><li>45 min</li><li>Intermediate</li></ul>
+        </article>
+        <article class="class-card" style="--c:#7b61ff">
+          <div class="cc-top"><span class="cc-num">03</span><span class="cc-int">Intensity ●●●○</span></div>
+          <h3>Ride</h3>
+          <p>Rhythm-based indoor cycling in our lights-down studio. Leaderboards optional, sweat guaranteed.</p>
+          <ul><li>45 min</li><li>All levels</li></ul>
+        </article>
+        <article class="class-card" style="--c:#3ad6ff">
+          <div class="cc-top"><span class="cc-num">04</span><span class="cc-int">Intensity ●○○○</span></div>
+          <h3>Reset</h3>
+          <p>Mobility, breathwork and guided stretching, followed by optional sauna and cold plunge.</p>
+          <ul><li>60 min</li><li>All levels</li></ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="schedule" id="schedule">
+      <div class="head">
+        <h2>This week</h2>
+        <p>Book up to 7 days ahead in the app. Free cancellation until 8 hours before class.</p>
+      </div>
+      <div class="days" id="days" role="tablist"></div>
+      <div class="slots" id="slots"></div>
+    </section>
+
+    <section class="coaches" id="coaches">
+      <div class="head">
+        <h2>Coached by<br /><span class="lime">the best.</span></h2>
+        <p>Every Pulse coach holds a degree or advanced certification in strength &amp; conditioning, and loves what they do.</p>
+      </div>
+      <div class="coach-grid">
+        <article class="coach"><div class="avatar" style="--a:#d4ff3a;--b:#2a3a00">MO</div><h3>Maya Okafor</h3><p>Head of Strength</p><span>Ex-GB weightlifting · MSc S&amp;C</span></article>
+        <article class="coach"><div class="avatar" style="--a:#ff4d2e;--b:#3b0d05">JR</div><h3>Jonas Reyes</h3><p>Burn Lead</p><span>Former pro rugby · CSCS</span></article>
+        <article class="coach"><div class="avatar" style="--a:#7b61ff;--b:#1a1240">SL</div><h3>Sasha Lin</h3><p>Ride Director</p><span>10 years teaching indoor cycling</span></article>
+        <article class="coach"><div class="avatar" style="--a:#3ad6ff;--b:#06303b">DA</div><h3>Dev Anand</h3><p>Mobility &amp; Recovery</p><span>Physiotherapist · Yoga 500hr</span></article>
+      </div>
+    </section>
+
+    <section class="testimonial">
+      <p class="big-quote">“I've been to every gym in East London. Pulse is the first place where a coach actually knew my numbers and pushed me past them. I'm <span class="lime">40kg up</span> on my deadlift in six months.”</p>
+      <p class="who">Priya S. · Member since 2024</p>
+    </section>
+
+    <section class="pricing" id="pricing">
+      <div class="head center">
+        <h2>Simple pricing</h2>
+        <div class="toggle" role="group" aria-label="Billing period">
+          <button class="active" data-period="monthly">Monthly</button>
+          <button data-period="annual">Annual <em>−20%</em></button>
+        </div>
+      </div>
+      <div class="price-grid">
+        <article class="plan">
+          <h3>Starter</h3>
+          <p class="desc">For trying things out</p>
+          <div class="price"><span class="cur">£</span><span class="amt" data-m="69" data-a="55">69</span><span class="per">/mo</span></div>
+          <ul><li>8 classes per month</li><li>All class types</li><li>App booking &amp; tracking</li><li class="no">Recovery suite</li></ul>
+          <a href="#" class="btn btn-ghost btn-block">Start free trial</a>
+        </article>
+        <article class="plan featured">
+          <span class="badge">Most popular</span>
+          <h3>Unlimited</h3>
+          <p class="desc">For committed training</p>
+          <div class="price"><span class="cur">£</span><span class="amt" data-m="129" data-a="103">129</span><span class="per">/mo</span></div>
+          <ul><li>Unlimited classes</li><li>All class types</li><li>Quarterly body composition scan</li><li>Recovery suite access</li></ul>
+          <a href="#" class="btn btn-lime btn-block">Start free trial</a>
+        </article>
+        <article class="plan">
+          <h3>Athlete</h3>
+          <p class="desc">For serious goals</p>
+          <div class="price"><span class="cur">£</span><span class="amt" data-m="249" data-a="199">249</span><span class="per">/mo</span></div>
+          <ul><li>Everything in Unlimited</li><li>2× monthly 1:1 coaching</li><li>Personal programming</li><li>Nutrition consultation</li></ul>
+          <a href="#" class="btn btn-ghost btn-block">Start free trial</a>
+        </article>
+      </div>
+      <p class="fine">No joining fee. Cancel anytime with 30 days' notice. Annual plans are billed upfront.</p>
+    </section>
+
+    <section class="cta">
+      <h2>Your first class<br />is <span class="outline-dark">on us.</span></h2>
+      <form class="cta-form" id="ctaForm">
+        <input type="email" placeholder="Your email address" required aria-label="Email" />
+        <button class="btn btn-dark" type="submit">Get my free pass</button>
+      </form>
+      <p class="cta-msg" id="ctaMsg" role="status"></p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="logo">PULSE<span>●</span></div>
+    <div class="f-cols">
+      <div><h4>Studio</h4><p>88 Curtain Road<br />London EC2A 3AH</p></div>
+      <div><h4>Hours</h4><p>Mon–Fri 6am–10pm<br />Sat–Sun 8am–6pm</p></div>
+      <div><h4>Follow</h4><p><a href="#">Instagram</a><br /><a href="#">Strava club</a></p></div>
+    </div>
+    <small>© <span id="year"></span> Pulse Athletics Ltd. A demonstration website.</small>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
